@@ -1,0 +1,6 @@
+{
+  "name": "FolioPress — Local-First A4 Resume Studio",
+  "description": "Free, local-first A4 resume builder with live multi-page preview, 3 distinct architectural templates, AI template generation, drag-and-drop section ordering, layout customization, JSON save/load, and selectable PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
